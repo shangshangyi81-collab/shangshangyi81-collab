@@ -54,7 +54,10 @@ Stay curious. Keep building.
 
 ## 🚀 项目
 
-> 🔜 新项目正在路上，敬请期待。
+| 🌊 **[Focus Flow · 专注小站](https://github.com/shangshangyi81-collab/focus-flow)** |
+| :---: |
+| 番茄钟 + 今日待办 + 每日一句，把想法变成作品 |
+| [▶️ 在线体验](https://shangshangyi81-collab.github.io/focus-flow/) · HTML / CSS / JavaScript |
 
 <br>
 
