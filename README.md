@@ -1,43 +1,63 @@
 <div align="center">
 
-# Hi, I'm shangyi 👋
+# 👋 Hi, I'm shangyi
 
-### 正在探索、学习，并把想法变成作品
+### ✨ 正在探索、学习，并把想法变成作品 ✨
 
-[GitHub](https://github.com/shangshangyi81-collab)
+<br>
+
+![Exploring](https://img.shields.io/badge/Exploring-8A2BE2?style=for-the-badge)
+![Learning](https://img.shields.io/badge/Learning-1E90FF?style=for-the-badge)
+![Building](https://img.shields.io/badge/Building-2EA44F?style=for-the-badge)
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-shangshangyi81--collab-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shangshangyi81-collab)
 
 </div>
 
 ---
 
-## 关于我
+```text
+$ whoami
+shangyi — a curious builder in progress
 
-你好，我是 **shangyi**。
+$ status
+learning · exploring · building
 
-这里会记录我学习、尝试和完成的东西——从第一个小项目开始，慢慢积累。
-
-## 正在进行
-
-- 🌱 持续学习新技术与新工具
-- 🛠️ 把想法做成可以运行、可以分享的作品
-- 📚 记录过程中的收获与踩过的坑
-
-## 项目
-
-> 新项目正在路上，敬请期待。
-
-<!-- 项目完成后，可以在这里加上：
-- **[项目名称](项目链接)** — 一句话介绍它解决了什么问题
--->
-
-## 联系我
-
-- GitHub: [@shangshangyi81-collab](https://github.com/shangshangyi81-collab)
+$ motto
+Stay curious. Keep building.
+```
 
 ---
 
 <div align="center">
 
-<sub>Stay curious. Keep building.</sub>
+## 🧭 我的节奏
+
+</div>
+
+| 🌱 学习 | 🛠️ 创造 | 📚 记录 |
+| :---: | :---: | :---: |
+| 持续学习新技术与新工具 | 把想法做成可以运行的作品 | 记录收获，也记录踩过的坑 |
+| 保持好奇，慢慢积累 | 从第一个小项目开始 | 让每一步都算数 |
+
+---
+
+<div align="center">
+
+## 🚀 项目
+
+> 🔜 新项目正在路上，敬请期待。
+
+<br>
+
+### 💬 联系我
+
+[![GitHub](https://img.shields.io/badge/Find_me_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shangshangyi81-collab)
+
+<br>
+
+<sub>⭐ Thanks for stopping by — see you in the next commit.</sub>
 
 </div>
