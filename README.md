@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/banner.webp" alt="shangyi profile banner" width="100%">
+
+</div>
+
+<div align="center">
+
 # 👋 Hi, I'm shangyi
 
 ### ✨ 正在探索、学习，并把想法变成作品 ✨
